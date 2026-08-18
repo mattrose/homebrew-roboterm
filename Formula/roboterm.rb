@@ -1,8 +1,8 @@
 class Roboterm < Formula
   desc "GTK4/VTE terminal emulator with tabs and pane splitting"
   homepage "https://github.com/mattrose/roboterm"
-  url "https://github.com/mattrose/roboterm/archive/refs/tags/v1.0.0.tar.gz"
-  sha256 "f7d359e744715b36db0492959e2ac1c59535db8418e00034a8eeec82c644952b"
+  url "https://github.com/mattrose/roboterm/archive/refs/tags/v1.0.2.tar.gz"
+  sha256 "197dc712906e7a1ea32cb3c1eb987b27d2d47e9feab6126e65e9896af16ce6ad"
   license "GPL-2.0-only"
   head "https://github.com/mattrose/roboterm.git", branch: "main"
 
