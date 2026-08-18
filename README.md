@@ -8,10 +8,15 @@ with tabs and pane splitting.
 
 ```sh
 brew tap mattrose/roboterm
+brew trust mattrose/roboterm
 brew install roboterm
 ```
 
 Then run `roboterm` from a graphical session.
+
+`brew trust` is required by Homebrew 6 and later, which refuses to load a
+formula from a third-party tap until you have explicitly trusted it. Without
+it the install fails with "Refusing to load formula ... from untrusted tap".
 
 ## What this installs
 
